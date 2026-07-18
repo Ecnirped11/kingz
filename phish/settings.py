@@ -9,6 +9,7 @@ ALLOWED_HOSTS = [
     "localhost",
     "127.0.0.1",
     "precontinental-unmourning-rubie.ngrok-free.dev",
+    'doornail-washhouse-squeezing.ngrok-free.dev',
     # 'trui-bnk.onrender.com',
     'trui-bnk-zhb3.onrender.com',
     'trui-bnk-production.up.railway.app'

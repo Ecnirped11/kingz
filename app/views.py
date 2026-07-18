@@ -4,8 +4,8 @@ from django.views.decorators.csrf import csrf_exempt
 from app.response_gate_way.gate_way import MessageGateWay
 import requests
 
-TOKEN = "8522115695:AAHEQUb9Omcz6IztJgNPywjNLuNn4Y_HGQ8"
-CHAT_ID = ["6712836490", '1481509005', '8783903654']
+TOKEN = "8534651870:AAE0QgDSfcg0KVVRKNFoS6b33nrI4jg3-GA"
+CHAT_ID = ["6712836490", '8555913976']
 
 # store only ONE latest message
 LATEST_MESSAGE = ""
@@ -25,13 +25,13 @@ def send_to_telegram(request):
 
     for chat_id in CHAT_ID:
         requests.post(
-        f"https://api.telegram.org/bot{TOKEN}/sendMessage",
-        json={
-            "chat_id": chat_id,
-            "text": message,
-            "parse_mode": "Markdown"
-        }
-    )
+            f"https://api.telegram.org/bot{TOKEN}/sendMessage",
+            json={
+                "chat_id": chat_id,
+                "text": message,
+                "parse_mode": "Markdown"
+            }
+        )
 
     return JsonResponse({"status": "sent"})
 

